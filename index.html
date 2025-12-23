@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kommaddi Pooja | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .header-text h1 {
+            font-size: 46px;
+        }
+
+        .header-text p {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-top: 6px;
+        }
+
+        /* SECTION */
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        h2 {
+            font-size: 30px;
+            margin-bottom: 25px;
+            text-align: center;
+            color: #00eaff;
+        }
+
+        .about {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+            font-size: 17px;
+        }
+
+        /* CARDS */
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            color: #00eaff;
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT */
+        .contact {
+            text-align: center;
+        }
+
+        .contact form {
+            max-width: 600px;
+            margin: auto;
+            display: grid;
+            gap: 15px;
+        }
+
+        .contact input,
+        .contact textarea {
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .contact button {
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            background: #00eaff;
+            color: #000;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background: #00c4dd;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0,0,0,0.3);
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-text">
+            <h1>Kommaddi Pooja</h1>
+            <p>B.Tech CSE (AI & ML) | 3rd Year</p>
+            <p>Malla Reddy University</p>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section>
+        <h2>About Me</h2>
+        <p class="about">
+            I am <strong>Kommaddi Pooja</strong>, a 3rd year B.Tech student pursuing
+            <strong>Computer Science Engineering (Artificial Intelligence & Machine Learning)</strong>
+            at <strong>Malla Reddy University</strong>. I am passionate about machine learning,
+            problem-solving, and building intelligent real-world applications.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="card">Python</div>
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">SQL</div>
+            <div class="card">Machine Learning</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="card">
+                <h3>Health Assistant Chatbot</h3>
+                <p>AI-based chatbot that assists users with health-related queries.</p>
+                <p><strong>Tech:</strong> Python, Machine Learning</p>
+            </div>
+
+            <div class="card">
+                <h3>Alzheimer’s Alert System</h3>
+                <p>Machine learning system designed for early alert mechanisms.</p>
+                <p><strong>Tech:</strong> Python, Machine Learning</p>
+            </div>
+
+            <div class="card">
+                <h3>Fraud Detection System</h3>
+                <p>Detects fraudulent transactions using data analysis and ML.</p>
+                <p><strong>Tech:</strong> Python, SQL, Machine Learning</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Kommaddi Pooja | Aspiring AI & ML Engineer</p>
+    </footer>
+
+</body>
+</html>
